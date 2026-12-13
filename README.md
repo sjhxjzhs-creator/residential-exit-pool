@@ -9,6 +9,9 @@ publishing a ready-to-import [Mihomo](https://github.com/MetaCubeX/mihomo)
 
 Built for the **Archil Holiday Hackathon** (Dec 2026).
 
+**Demo video:** https://youtube.com/shorts/JHT02PlR7O8
+**Entry post:** https://x.com/sinkcoax/status/2132002822334144852
+
 ## Why
 
 Free public VPN nodes are mostly useless for anything that checks IP
