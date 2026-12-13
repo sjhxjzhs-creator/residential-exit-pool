@@ -1,0 +1,344 @@
+{
+  "summary": {
+    "generated_at": "2026-12-13T05:58:21Z",
+    "source": "local:vpngate-snapshot.csv",
+    "countries": [
+      "JP",
+      "KR"
+    ],
+    "pool_total": 16,
+    "reachable": 16,
+    "per_country": {
+      "JP": 8,
+      "KR": 8
+    },
+    "tiers": {
+      "clean residential": 4,
+      "proxy-flagged": 12,
+      "unknown": 0,
+      "datacenter (spare)": 0
+    }
+  },
+  "nodes": [
+    {
+      "name": "JP-01-vpn156555613-298d",
+      "country": "JP",
+      "host": "vpn156555613",
+      "ip": "106.156.229.156",
+      "score": 1571223,
+      "speed_mbps": 387,
+      "sessions": 82,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 1,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "106.156.229.156",
+      "port": 1386,
+      "proto": "tcp"
+    },
+    {
+      "name": "JP-02-vpn501671840-939a",
+      "country": "JP",
+      "host": "vpn501671840",
+      "ip": "119.83.242.105",
+      "score": 1568788,
+      "speed_mbps": 57,
+      "sessions": 65,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 1,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "119.83.242.105",
+      "port": 1285,
+      "proto": "tcp"
+    },
+    {
+      "name": "JP-03-pubvpn-182-dec0",
+      "country": "JP",
+      "host": "public-vpn-182",
+      "ip": "219.100.37.177",
+      "score": 2610799,
+      "speed_mbps": 1098,
+      "sessions": 169,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 4,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "219.100.37.177",
+      "port": 443,
+      "proto": "tcp"
+    },
+    {
+      "name": "JP-04-pubvpn-206-5465",
+      "country": "JP",
+      "host": "public-vpn-206",
+      "ip": "219.100.37.165",
+      "score": 2861157,
+      "speed_mbps": 543,
+      "sessions": 102,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 5,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "219.100.37.165",
+      "port": 443,
+      "proto": "tcp"
+    },
+    {
+      "name": "JP-05-pubvpn-122-b46b",
+      "country": "JP",
+      "host": "public-vpn-122",
+      "ip": "219.100.37.62",
+      "score": 2573855,
+      "speed_mbps": 269,
+      "sessions": 55,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 5,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "219.100.37.62",
+      "port": 443,
+      "proto": "tcp"
+    },
+    {
+      "name": "JP-06-pubvpn-222-c835",
+      "country": "JP",
+      "host": "public-vpn-222",
+      "ip": "219.100.37.183",
+      "score": 2202795,
+      "speed_mbps": 518,
+      "sessions": 72,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 5,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "219.100.37.183",
+      "port": 443,
+      "proto": "tcp"
+    },
+    {
+      "name": "JP-07-pubvpn-164-8b82",
+      "country": "JP",
+      "host": "public-vpn-164",
+      "ip": "219.100.37.128",
+      "score": 2711786,
+      "speed_mbps": 434,
+      "sessions": 75,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 6,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "219.100.37.128",
+      "port": 443,
+      "proto": "tcp"
+    },
+    {
+      "name": "JP-08-pubvpn-37-689f",
+      "country": "JP",
+      "host": "public-vpn-37",
+      "ip": "219.100.37.1",
+      "score": 2431426,
+      "speed_mbps": 1180,
+      "sessions": 197,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 6,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "219.100.37.1",
+      "port": 443,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-01-vpn953140495-2d01",
+      "country": "KR",
+      "host": "vpn953140495",
+      "ip": "175.195.205.165",
+      "score": 978559,
+      "speed_mbps": 427,
+      "sessions": 70,
+      "tier": 0,
+      "spare": false,
+      "latency_ms": 0,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": false,
+        "hosting": false
+      },
+      "server": "175.195.205.165",
+      "port": 995,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-02-vpn644966086-6007",
+      "country": "KR",
+      "host": "vpn644966086",
+      "ip": "121.148.148.253",
+      "score": 867248,
+      "speed_mbps": 409,
+      "sessions": 65,
+      "tier": 0,
+      "spare": false,
+      "latency_ms": 0,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": false,
+        "hosting": false
+      },
+      "server": "121.148.148.253",
+      "port": 1689,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-03-vpn270057496-5051",
+      "country": "KR",
+      "host": "vpn270057496",
+      "ip": "59.8.48.235",
+      "score": 749363,
+      "speed_mbps": 288,
+      "sessions": 63,
+      "tier": 0,
+      "spare": false,
+      "latency_ms": 0,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": false,
+        "hosting": false
+      },
+      "server": "59.8.48.235",
+      "port": 995,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-04-vpn913143347-b608",
+      "country": "KR",
+      "host": "vpn913143347",
+      "ip": "168.126.13.106",
+      "score": 1275678,
+      "speed_mbps": 15,
+      "sessions": 70,
+      "tier": 0,
+      "spare": false,
+      "latency_ms": 1,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": false,
+        "hosting": false
+      },
+      "server": "168.126.13.106",
+      "port": 995,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-05-vpn498800789-9baa",
+      "country": "KR",
+      "host": "vpn498800789",
+      "ip": "1.230.209.219",
+      "score": 1397632,
+      "speed_mbps": 470,
+      "sessions": 61,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 0,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "1.230.209.219",
+      "port": 995,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-06-vpn517964018-f97c",
+      "country": "KR",
+      "host": "vpn517964018",
+      "ip": "1.240.128.118",
+      "score": 1375786,
+      "speed_mbps": 43,
+      "sessions": 41,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 0,
+      "seen_runs": 1,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "1.240.128.118",
+      "port": 1323,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-07-vpn916299088-3581",
+      "country": "KR",
+      "host": "vpn916299088",
+      "ip": "203.251.182.70",
+      "score": 860219,
+      "speed_mbps": 134,
+      "sessions": 52,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 0,
+      "seen_runs": 1,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "203.251.182.70",
+      "port": 995,
+      "proto": "tcp"
+    },
+    {
+      "name": "KR-08-vpn630232793-3168",
+      "country": "KR",
+      "host": "vpn630232793",
+      "ip": "183.96.121.105",
+      "score": 737002,
+      "speed_mbps": 82,
+      "sessions": 36,
+      "tier": 1,
+      "spare": false,
+      "latency_ms": 0,
+      "seen_runs": 2,
+      "verdict": {
+        "proxy": true,
+        "hosting": false
+      },
+      "server": "183.96.121.105",
+      "port": 1278,
+      "proto": "tcp"
+    }
+  ]
+}

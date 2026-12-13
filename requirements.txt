@@ -1,0 +1,2 @@
+# agent.py is pure standard library. Only the deploy script needs the SDK.
+archil>=0.27

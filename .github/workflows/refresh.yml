@@ -1,0 +1,24 @@
+name: Refresh exit pool on Archil
+
+# Archil has no built-in cron; this workflow triggers a harvest cycle
+# (one serverless disk.exec call) every 6 hours. Requires repo secrets
+# ARCHIL_API_KEY and ARCHIL_REGION.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install archil
+      - name: Harvest on Archil disk (status sandbox unchanged)
+        env:
+          ARCHIL_API_KEY: ${{ secrets.ARCHIL_API_KEY }}
+          ARCHIL_REGION: ${{ secrets.ARCHIL_REGION }}
+        run: python3 deploy_archil.py --no-status

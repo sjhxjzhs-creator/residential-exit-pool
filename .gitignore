@@ -1,0 +1,6 @@
+# Agent state and generated artifacts (live on the Archil disk in prod)
+data/*.json
+out/
+__pycache__/
+*.pyc
+.env

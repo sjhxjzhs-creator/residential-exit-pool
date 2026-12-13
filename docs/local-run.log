@@ -1,0 +1,30 @@
+[agent] fetched node list from local:vpngate-snapshot.csv (1307089 bytes)
+[agent] IP classification: 28/28 verdicts (0 datacenter, 4 clean)
+[agent] JP: 14 candidates -> pool of 8 (8 reachable)
+[agent] KR: 14 candidates -> pool of 8 (8 reachable)
+[agent] wrote pool.json, mihomo.yaml, status.html to out
+{
+  "generated_at": "2026-12-13T05:58:17Z",
+  "source": "local:vpngate-snapshot.csv",
+  "countries": [
+    "JP",
+    "KR"
+  ],
+  "pool_total": 16,
+  "reachable": 16,
+  "per_country": {
+    "JP": 8,
+    "KR": 8
+  },
+  "tiers": {
+    "clean residential": 4,
+    "proxy-flagged": 12,
+    "unknown": 0,
+    "datacenter (spare)": 0
+  }
+}
+[agent] fetched node list from local:vpngate-snapshot.csv (1307089 bytes)
+[agent] IP classification: 28/28 verdicts (0 datacenter, 4 clean)
+[agent] JP: 14 candidates -> pool of 8 (8 reachable)
+[agent] KR: 14 candidates -> pool of 8 (8 reachable)
+[agent] wrote pool.json, mihomo.yaml, status.html to out
